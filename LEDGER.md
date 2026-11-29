@@ -8,3 +8,11 @@
 | Versi | Waktu (WIB) | Skor lokal | Status | Slot tersisa |
 |---|---|---|---|---|
 | v1 | 29 Nov 2026 ~09:59 | gate lolos; sha256 0820217a…968aa (2 run identik) | Dibangun, BELUM disubmit | 6 hari ini / 20 total |
+
+## Submission
+
+- Submission: 01a22542-d209-7441-8bc2-283842f3e3f2
+- Commit: bad401e6c7f440b045328b1c35eabfe1aaaece12
+- Repo: https://github.com/lukmannurh/news-image-20261128
+- Claim code: AF-SMGDH-2FMAJ-KC727-HANYV
+- Submitted: 2026-11-29T03:04:43.962Z (parent pipeline)
